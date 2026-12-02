@@ -44,7 +44,7 @@ Construyo aplicaciones de extremo a extremo, del modelo de datos a la interfaz, 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
 | **[CastilGuard](https://castilguard.com)** | Teleasistencia con visión artificial: detecta caídas en casa con una cámara normal, procesando el vídeo en local | Python · OpenCV · YOLOv8 · Angular · ASP.NET Core · SignalR · PostgreSQL |
-| **[Castilfac (TFG)](https://www.linkedin.com/posts/pablo-m-del-castillo-l%C3%B3pez-5145aa3b8_desarrolloweb-angular21-nodejs-activity-7460954697420513280-abh3)** | ERP SaaS multi-tenant para carpinterías metálicas, de la oficina al taller | Angular 21 · Node.js · MariaDB · Stripe · Docker |
+| **[Castilfac (TFG)](https://github.com/Pablocstlpz/Castilfac)** · [demo](https://castilfac.pablosrv.com) | ERP SaaS multi-tenant para carpinterías metálicas, de la oficina al taller | Angular 21 · Node.js · MariaDB · Stripe · Docker |
 | **[Autorreparación con IA](https://www.linkedin.com/posts/pablo-m-del-castillo-l%C3%B3pez-5145aa3b8_castilfac-devops-automation-activity-7463128955756318721-qmku)** | Un agente LLM diagnostica y repara contenedores caídos, con aprobación humana por Telegram | n8n · Agente LLM · Uptime Kuma · Docker |
 | **[Castilglass Flota](https://www.linkedin.com/posts/pablo-m-del-castillo-l%C3%B3pez-5145aa3b8_softwareengineering-fullstack-angular-activity-7480607317307281408-qAL_)** | PWA de trazabilidad de la flota de furgonetas de una empresa | Angular 21 · Node.js · MongoDB · MinIO |
 | **[castilglass.es](https://castilglass.es)** | Web corporativa estática con Lighthouse 98–100 y SEO técnico | Angular 21 · SSG · Tailwind v4 |
@@ -69,9 +69,11 @@ Nació por un motivo personal: saber que una caída de mis abuelos en casa no va
 
 El taller familiar dependía del papel y de llamadas cruzadas para pasar un presupuesto de la oficina a las cortadoras.
 
-- **SaaS multi-tenant**: una única base MariaDB da servicio a varias empresas aisladas lógicamente mediante un middleware que inyecta *scopes* de Sequelize a partir del JWT.
-- Cuando la oficina aprueba un pedido, se sincroniza en tiempo real con el panel del operario, que ve el despiece exacto en milímetros (mermas dinámicas y PDF con jsPDF).
-- Suscripciones con **Stripe**, tres capas de *guards*, desplegado con **Docker y Nginx** y despliegue automático desde GitHub.
+- **SaaS multi-tenant**: una única base MariaDB da servicio a varias empresas aisladas lógicamente: el `empresa_id` sale siempre del JWT y cada controlador verifica que el recurso pertenece a esa empresa.
+- Cuando la oficina aprueba un presupuesto, el pedido se asigna a un operario, que lo ve en su panel móvil con el despiece y las mermas, y descarga la hoja de fabricación en PDF (jsPDF).
+- Suscripciones con **Stripe**, tres capas de *guards*, desplegado con **Docker y Nginx** y despliegue automático desde GitHub, **85 tests de integración** contra MariaDB real y CI con GitHub Actions.
+
+👉 [Código](https://github.com/Pablocstlpz/Castilfac) · [Demo en vivo](https://castilfac.pablosrv.com)
 
 `Angular 21` · `Node.js` · `Express` · `MariaDB` · `Stripe API` · `Docker` · `SaaS`
 </details>
