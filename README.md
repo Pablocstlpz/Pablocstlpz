@@ -6,11 +6,28 @@ Encuentro problemas y construyo la solución a medida.
 
 [Portfolio](https://portfolio.pablosrv.com) · [LinkedIn](https://www.linkedin.com/in/pablo-del-castillo-lopez) · [pmcastillolopez@gmail.com](mailto:pmcastillolopez@gmail.com)
 
-> **EN** · Full Stack Developer at Indra Group. I like programming and I like understanding the problem behind it: a manual process, outdated technology or an application that no longer fits. Outside work I build my own products, from idea to production.
+> **EN** · Full Stack Developer at Indra Group. I identify problems and solve them by programming: web and mobile applications, applied AI and automation. Outside work I build my own products, from idea to production.
 
 ---
 
-Me gusta programar y me gusta entender el problema que hay detrás. Me adapto a lo que pida cada caso: un proceso que se sigue haciendo a mano, una tecnología que se ha quedado desfasada o una aplicación que ya no sirve para lo que se necesita.
+**Identifico problemas y los soluciono programando.**
+
+Entiendo bien el problema, veo cómo se resuelve hoy y defino los pasos para llegar a una solución a medida. Da igual que sea un proceso que se sigue haciendo a mano, una tecnología desfasada o una aplicación que ya no sirve: la construyo yo, de principio a fin.
+
+## Lo que programo
+
+- **Aplicaciones web y móviles completas**, del frontend a la base de datos: Angular, TypeScript, Node.js, ASP.NET Core (C#), Python y FastAPI.
+- **Inteligencia artificial aplicada:** agentes, RAG, servidores MCP, modelos locales y visión artificial (OpenCV, YOLOv8).
+- **Automatización e integración entre sistemas** con n8n, APIs REST y webhooks.
+- **Bases de datos y despliegue:** PostgreSQL, MariaDB, MongoDB, Docker y GitHub Actions en mi propio servidor.
+
+## Tecnologías
+
+- **Frontend:** Angular (Signals, RxJS, PWA, SSG), TypeScript, React, Tailwind CSS
+- **Backend:** Node.js · Express, ASP.NET Core · C#, SignalR, Python · FastAPI
+- **Datos:** PostgreSQL, MariaDB · MySQL, MongoDB, SQLite
+- **IA y automatización:** n8n, MCP, RAG, Claude, Groq, Ollama, OpenCV · YOLOv8, Claude Code
+- **DevOps:** Docker Compose, GitHub Actions, Nginx · Caddy, Cloudflare Tunnels, Linux
 
 ## Cómo trabajo
 
@@ -50,14 +67,6 @@ Me gusta programar y me gusta entender el problema que hay detrás. Me adapto a 
 | Mar — jun 2024 | Técnico de sistemas (prácticas) | Litopress SL |
 
 **Formación:** Técnico Superior en Desarrollo de Aplicaciones Web (IES Trassierra, 2024–2026) · Técnico en Sistemas Microinformáticos y Redes (IES Lope de Vega, 2022–2024).
-
-## Tecnologías
-
-- **Frontend:** Angular (Signals, RxJS, PWA, SSG), TypeScript, React, Tailwind CSS
-- **Backend:** Node.js · Express, ASP.NET Core · C#, SignalR, Python · FastAPI
-- **Datos:** PostgreSQL, MariaDB · MySQL, MongoDB, SQLite
-- **IA y automatización:** n8n, MCP, RAG, Claude, Groq, Ollama, OpenCV · YOLOv8, Claude Code
-- **DevOps:** Docker Compose, GitHub Actions, Nginx · Caddy, Cloudflare Tunnels, Linux
 
 ---
 
