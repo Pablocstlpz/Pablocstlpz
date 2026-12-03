@@ -33,10 +33,12 @@ Entiendo bien el problema, veo cómo se resuelve hoy y defino los pasos para lle
 
 1. **Primero, el problema.** Lo entiendo con quien lo sufre antes de proponer nada.
 2. **IA donde aporta; código donde basta.** Decido qué merece software, qué basta con automatizar y dónde aporta de verdad la IA.
-3. **Si no está en producción, no está terminado.** De principio a fin, con pruebas y documentado: más de 300 tests automatizados en mis productos.
+3. **Si no está en producción, no está terminado.** De principio a fin, con pruebas y documentado: más de 1.100 tests automatizados en mis productos.
 4. **En lo crítico, decide una persona.** Uso la IA a diario, pero la revisión y las decisiones son mías.
 
 ## En Indra Group
+
+Audito los procesos que los usuarios reportan o ven complejos, busco la solución y la construyo.
 
 - **9.500 componentes eléctricos normalizados** con un pipeline en producción (n8n) que combina scraping por fabricante, fichas técnicas en PDF y descripciones generadas con IA.
 - **IA que no inventa:** validador de dos capas (grounding por tokens + extracción determinista). La IA solo describe lo que respalda una fuente.
@@ -48,13 +50,13 @@ Entiendo bien el problema, veo cómo se resuelve hoy y defino los pasos para lle
 
 | Proyecto | El problema | Prueba | Enlaces |
 |---|---|---|---|
-| **CastilGuard** | Una persona mayor que vive sola se cae y nadie se entera en horas. Detección de caídas con visión artificial en local; el vídeo no sale de casa. | Panel en tiempo real para la familia y calibración pasiva del suelo. En desarrollo | [castilguard.com](https://castilguard.com) |
-| **CastilVista** | En una carpintería, cada trabajo va de la casa a la oficina en papel y por WhatsApp. Medición, registro de cada trabajo y simulación de la ventana sobre la foto, en el móvil. | Modelo de segmentación propio en servidor propio. En desarrollo | — |
+| **CastilGuard** | Una persona mayor que vive sola se cae y nadie se entera en horas. Detección de caídas con visión artificial en local; el vídeo no sale de casa. | Panel en tiempo real para la familia y calibración pasiva del suelo. 846 tests. En desarrollo | [castilguard.com](https://castilguard.com) |
+| **CastilVista** | En una carpintería, cada trabajo va de la casa a la oficina en papel y por WhatsApp. Medición, registro de cada trabajo y simulación de la ventana sobre la foto, en el móvil. | Solo enseña lo que la empresa fabrica: su catálogo real. En desarrollo | — |
 | **[Castilfac](https://github.com/Pablocstlpz/Castilfac)** | Talleres de carpintería metálica que llevan presupuestos y pedidos en papel. SaaS multiempresa del presupuesto al operario en planta. Proyecto final del DAW. | 95 tests de integración contra MariaDB real, CI en cada push | [Demo](https://castilfac.pablosrv.com) · [Código](https://github.com/Pablocstlpz/Castilfac) |
 | **[Castilfootball](https://github.com/Pablocstlpz/Castilfootball)** | Porras de LaLiga que había que puntuar a mano. Se puntúan solas con datos reales. | 34 casos de prueba con xUnit, CI con GitHub Actions | [Demo](https://castilfootball.pablosrv.com) · [Código](https://github.com/Pablocstlpz/Castilfootball) |
 | **[SaaS-O-Matic](https://github.com/Pablocstlpz/SaaS-O-Matic)** | Simulador de suscripciones SaaS construido con IA y Spec-Driven Development en menos de dos días. | 173 tests, 28 prompts y 38 decisiones documentadas | [Demo](https://saas-o-matic.pablosrv.com) · [Código](https://github.com/Pablocstlpz/SaaS-O-Matic) |
-| **CASTILGLASS** | La web de la empresa familiar: rápida, accesible y con informe SEO mensual automático. | Lighthouse 98–100 en producción | [castilglass.es](https://castilglass.es) |
-| **Automatizaciones n8n** | Organizador de correo, publicación en LinkedIn, autorreparación de servidores y Claude Ops vía MCP. | 271 correos clasificados en 7 días, el 48 % sin llamar a la IA | — |
+| **CASTILGLASS** | La web de la empresa familiar: rápida, accesible y con informe mensual automático en Telegram. | Lighthouse 98–100 en producción | [castilglass.es](https://castilglass.es) |
+| **Automatizaciones n8n** | Organizador de correo, publicación en LinkedIn y Claude Ops vía MCP; antes, autorreparación de servidores. | 271 correos clasificados en 7 días, el 48 % sin llamar a la IA | — |
 
 ## Trayectoria
 
@@ -62,7 +64,7 @@ Entiendo bien el problema, veo cómo se resuelve hoy y defino los pasos para lle
 |---|---|---|
 | Jul 2026 — actualidad | Desarrollador de Software · Automatización e IA | Indra Group (Minsait) |
 | Mar — jul 2026 | Desarrollador de Software (prácticas → jornada completa) | Deuser · Indra Group |
-| Jul 2024 — actualidad | Digitalización y Desarrollo | CASTILGLASS SLL (empresa familiar) |
+| Jul 2024 — actualidad | Digitalización y Desarrollo | CASTILGLASS SLL (empresa familiar): digitalizarla y, con ella, el sector |
 | May 2025 | Programador web (prácticas) | Universidad de Córdoba |
 | Mar — jun 2024 | Técnico de sistemas (prácticas) | Litopress SL |
 
